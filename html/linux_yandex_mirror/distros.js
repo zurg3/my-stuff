@@ -1,6 +1,6 @@
 // Debian
 const debian = {
-  version: '13.7.0',
+  version: '13.8.0',
   codename: 'Trixie',
   arch: 'amd64'
 };

@@ -32,9 +32,27 @@ const iv_playlist_link = document.getElementById('iv_playlist_link');
 
 input_block.hidden = false;
 
-const ppd_hosts = ['piped.video', 'cf.piped.video', 'az.piped.video', 'piped.private.coffee', 'piped.wireway.ch'];
-const yy_hosts = ['ytify.pp.ua', 'ytify.netlify.app'];
-const iv_hosts = ['yt.omada.cafe', 'invidious.schenkel.eti.br', 'yt.chocolatemoo53.com', 'echostreamz.com', 'inv.miningtcup.me', 'invidious.nerdvpn.de'];
+const ppd_hosts = [
+  'piped.video',
+  'cf.piped.video',
+  'az.piped.video',
+  'piped.private.coffee',
+  'piped.wireway.ch',
+  'piped.ducks.party'
+];
+const yy_hosts = [
+  'ytify.pp.ua',
+  'ytify.netlify.app'
+];
+const iv_hosts = [
+  'yt.chocolatemoo53.com',
+  'eu.yt.chocolatemoo53.com',
+  'yt.omada.cafe',
+  'invidious.schenkel.eti.br',
+  'inv.miningtcup.me',
+  'invidious.nerdvpn.de',
+  'echostreamz.com'
+];
 
 let video_id = '';
 let playlist_id = '';
@@ -130,9 +148,7 @@ function convert() {
 
 function add_unique_host(host_list, raw_input) {
   if (!raw_input) return;
-
   const clean_host = raw_input.trim();
-
   if (!clean_host) return;
 
   host_list.unshift(clean_host);
@@ -192,7 +208,10 @@ async function play_audio() {
         audio_info.innerHTML = `${author} - <b>${title}</b> [${bitrate} kbps]`;
 
         audio_options.hidden = false;
-        copy_audio_name_button.setAttribute('onclick', `copy_text('${author} - ${title}')`);
+
+        copy_audio_name_button.onclick = () => {
+          copy_text(`${author} - ${title}`);
+        };
 
         if ('mediaSession' in navigator) {
           const artwork_list = [];

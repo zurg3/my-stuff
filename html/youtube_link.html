@@ -11,17 +11,15 @@
   <body>
     <h2>YouTube share link converter</h2>
     <div id="input" hidden>
-      <h3>Original Link <input type="button" id="help_button" value="?" onclick="show_help()"></h3>
+      <h3>Original Link <input type="button" id="help_button" value="?" title="Show help" onclick="show_help()"></h3>
       <p><input type="url" id="original_link" size="60" autocomplete="off"></p>
       <p>
         <input type="checkbox" id="video_option" checked><label for="video_option">Video</label>
         <input type="checkbox" id="playlist_option"><label for="playlist_option">Playlist</label>
       </p>
       <p>
-        <input type="button" id="custom_hosts_button" value="Add custom hosts" onclick="add_custom_hosts()">
-      </p>
-      <p>
         <input type="button" id="convert_button" value="Convert" onclick="convert()">
+        <input type="button" id="custom_hosts_button" value="+" title="Add custom hosts" onclick="add_custom_hosts()">
         <input type="button" id="clear_input_button" value="Clear" onclick="clear_input()">
       </p>
     </div>
