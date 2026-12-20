@@ -45,13 +45,13 @@ const yy_hosts = [
   'ytify.netlify.app'
 ];
 const iv_hosts = [
+  'invi.susurrando.com',
   'yt.chocolatemoo53.com',
   'eu.yt.chocolatemoo53.com',
   'yt.omada.cafe',
   'invidious.schenkel.eti.br',
   'inv.miningtcup.me',
-  'invidious.nerdvpn.de',
-  'echostreamz.com'
+  'invidious.nerdvpn.de'
 ];
 
 let video_id = '';

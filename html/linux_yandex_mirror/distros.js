@@ -53,6 +53,10 @@ const ubuntu = {
 const linux_mint = {
   releases: [
     {
+      version: '27',
+      codename: 'Adrien'
+    },
+    {
       version: '22.3',
       codename: 'Zena'
     },
@@ -119,9 +123,9 @@ const fedora = {
 // Alpine Linux
 const alpine_linux = {
   releases: [
+    '3.25',
     '3.24',
-    '3.23',
-    '3.22'
+    '3.23'
   ],
   editions: {
     'standard': 'Standard',
